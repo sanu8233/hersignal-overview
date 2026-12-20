@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>HerSignal: the full picture, and where I'd love your help</title>
+<meta name="description" content="HerSignal helps a woman explain recurring symptoms to her doctor. The problem, the evidence with strength ratings, what is done, what is missing, and how we can catch up.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared.css">
+</head>
+<body>
+<div class="wrap">
+
+  <span class="logo">hersignal<span class="d"></span></span>
+  <h1>So women don't lose what they meant to say.</h1>
+  <p class="lead">Komal Solanki · Bengaluru · December 2026 · Written for family in Canada</p>
+  <p>HerSignal helps a woman explain recurring symptoms to her doctor. She leaves a short voice note in the morning. It becomes a one-page brief she takes to her appointment: her own words, with dates and counts. <b>It never diagnoses and never interprets her. It quotes and counts, nothing else.</b></p>
+  <p>I am starting with broken sleep in perimenopause, because that is where the problem is sharpest and best documented. The format is designed to extend to other recurring, hard-to-describe conditions later.</p>
+  <div class="box"><b>How to read the evidence here.</b> Every claim carries a strength rating, because I would rather you trust the weak ones less than trust all of them equally. <b>Strong</b>: large or rigorous studies, or something I saw first-hand. <b>Moderate</b>: a solid source, but one survey or indirect. <b>Weak</b>: one person, an opinion, or a self-selected sample. <b>None</b>: not tested yet.</div>
+
+  <h2>1 · The problem</h2>
+  <p>Perimenopause runs for years. Sleep breaks, mood shifts, memory slips, periods change. It is diagnosed from a pattern over time, because there is no definitive test for it. UK guidance says no hormone test is needed over 45. The diagnosis lives in the history.</p>
+  <p>Then she gets ten minutes with a doctor, and has to compress months into a few sentences. The pattern, the one thing the diagnosis depends on, is what gets lost. And so she is very often told it is stress.</p>
+  <p class="note">On a public forum, a woman brought her boyfriend to the appointment so she would be believed. He said, "well, you have been very stressed lately", and the doctor stopped exploring.</p>
+  <p>This is not a story about bad doctors. It is a story about a condition that only shows up over time being assessed in a format that cannot see time.</p>
+
+  <h2>2 · What happens when it is not recognised</h2>
+  <p>I want to answer this carefully, including where the evidence does not support the strong version of the claim.</p>
+  <table>
+    <tr><th>What happens</th><th>Evidence</th><th>Strength</th></tr>
+    <tr><td>She is sent down the wrong path. In a large UK clinic survey, about 39% were offered antidepressants before HRT. In related reporting, only about 19.1% of those women had a formal mood diagnosis</td><td>Clinic survey; news reporting</td><td>Moderate</td></tr>
+    <tr><td>It takes repeated visits. Around 1 in 3 UK women needed many GP visits before perimenopause was recognised</td><td>Fawcett Society survey</td><td>Moderate</td></tr>
+    <tr><td>Most never present at all. In a Mayo Clinic survey of roughly 5,000 midlife women, most never sought care; about 65% preferred to manage alone</td><td>Large survey</td><td>Moderate</td></tr>
+    <tr><td>Untreated insomnia roughly doubles later depression risk, and in one strong trial, treating insomnia cut new depression by more than half</td><td>Meta-analysis of 21 cohorts; CBT-I randomised trial</td><td>Strong</td></tr>
+    <tr><td>Persistent insomnia is associated with later cardiovascular events (SWAN: about 70% higher risk over 22 years)</td><td>Observational cohort, self-reported events</td><td>Observational only</td></tr>
+    <tr><td>Sleep problems affect 31 to 42% of perimenopausal women (SWAN); Indian studies report 52 to 64%</td><td>Cohort and national studies</td><td>Strong</td></tr>
+  </table>
+  <div class="box"><b>The honest limit, which I will not cross.</b> No trial in perimenopausal women shows that treating insomnia prevents depression, heart disease or diabetes. So I do not claim HerSignal improves health outcomes. I claim one thing only: her doctor sees the pattern. What the doctor does next is the doctor's job, not my product's. I also never promise better sleep or less stress.</div>
+
+  <h2>3 · Who else is working on this</h2>
+  <p>I surveyed roughly 80 apps in October. The field is real and moving, which is why the specific gap matters.</p>
+  <table>
+    <tr><th>Who</th><th>What they do</th><th>Where the gap remains</th></tr>
+    <tr><td>Flo Health / Flo Clinic</td><td>Bought the US menopause clinic Elektra Health in Dec 2026. Clinicians, labs and prescriptions inside the app</td><td>US only from early 2027. A closed loop: their clinicians, not her own doctor</td></tr>
+    <tr><td>Femaware</td><td>Symptom, treatment and lifestyle tracking; on-device data; a clinician page</td><td>Tracking-first. Closest competitor to watch</td></tr>
+    <tr><td>Vina Health</td><td>Structured symptom history for endometriosis and fibroids</td><td>Same thesis, different conditions</td></tr>
+    <tr><td>Ambient scribes / EHR AI</td><td>Transcribe the consultation itself</td><td>They start when she walks in. The months before are still missing</td></tr>
+  </table>
+  <p>The gap I found: no app combines voice-first capture with a brief built for her own doctor, outside a closed clinic loop. <b>Moderate</b>: real on desk research, not yet tested with any doctor. And on public forums, women already build these briefs by hand before appointments. The behaviour exists. The tool does not.</p>
+
+  <h2>4 · Why voice, and why it quotes rather than summarises</h2>
+  <p><b>Why voice.</b> In a preregistered crossover study of 87 people, voice diaries produced more than double the language of typed diaries. In the morning, after a broken night, talking is the easiest thing to do. <b>Moderate.</b></p>
+  <p><b>Why it refuses to interpret.</b> This is the decision I am most sure about, and it came from a failure. I ran an accuracy check on my own prototype. It had no AI in it, just keyword rules. It still turned "snapped at the kids" into "low mood or anxiety", a label she never used. It counted "without snapping" as snapping. And it silently dropped night sweats she had mentioned more than once.</p>
+  <p>I stopped building and wrote rules instead: every line must trace to something she said, with a date. Numbers come from code, not inference. Nothing is dropped or flipped. No diagnosis words. A rules checker and an evaluation have to pass before any brief is generated automatically.</p>
+  <p>I also cut voice-based emotion and depression detection entirely: accuracy is around 71 to 74%, so most positive flags would be false, menopause itself lowers voice pitch, and it would make this a regulated device. <b>Strong.</b></p>
+
+  <h2>5 · Where it has got to</h2>
+  <table>
+    <tr><th>Done</th><th>Detail</th></tr>
+    <tr><td>Three months of research</td><td>Social listening on public forums, early testers, and a decision log recording the evidence behind every choice, including a graveyard of ideas I killed and why</td></tr>
+    <tr><td>A direction change, driven by testers</td><td>I started building a companion app. Testers showed the sharpest pain was not loneliness but not being believed by a doctor. I cut the companion features and followed them to the appointment</td></tr>
+    <tr><td>A working prototype</td><td>Voice capture and a generated one-page brief</td></tr>
+    <tr><td>An independent usability study</td><td>Completed this month by graduate students at Pratt Institute's Digital Experience Center, New York. I took part of their findings and refused part, with reasons logged</td></tr>
+    <tr><td>A clinician study, designed in full</td><td>Interview guide; a card sort of 20 brief items; a timed comprehension test; a side-by-side faithfulness check</td></tr>
+    <tr><td>A doctor in India has agreed to a call</td><td>A first conversation this Sunday. Nothing learned from it yet</td></tr>
+  </table>
+  <div class="box"><b>What is missing, said plainly.</b><br>No doctor has seen the brief. Zero clinician interviews so far. The core claim, "a doctor reads it in thirty seconds", is untested.<br>No users, no pilot, no revenue. It is pre-launch.<br>No Canadian conversations until this one.<br>No clarity on regulation. I have designed conservatively to stay on the right side of the medical-device line, but I am guessing where that line is.</div>
+
+  <h2>6 · The challenge, and the deadline</h2>
+  <p>The Chrysalis Innovation Challenge, run by SE Health in Canada, under their Living Well theme, which includes women's health. Applications close 22 January 2027; finalists pitch in Toronto in April.</p>
+  <p>I asked the organisers whether something at my stage could apply. They said a working prototype, an independent usability study and documented customer discovery are strong foundations, and told me what to add:</p>
+  <ol style="margin-left:22px;max-width:42rem">
+    <li>Clinician validation: what I learn from clinician interviews, especially whether doctors read the brief and act on it.</li>
+    <li>My path to market: next milestones and timeline.</li>
+    <li>Safety and privacy: accuracy and safety rules, and how health information in voice notes is protected. Regulatory, ethics and legal considerations are part of their evaluation criteria.</li>
+  </ol>
+  <p>They also said that for an individual applicant, incorporation is preferred but not required, and what matters most is a clear structure, an accountable team and a credible pathway to the Canadian market.</p>
+
+  <h2>7 · Areas where your perspective could help — whenever we catch up</h2>
+  <p>No specific asks or pressure here—first, I just wanted you to have the full picture. Whenever you have a few minutes to glance through this, I would love to hop on a quick Google Meet call to catch up and hear your thoughts on wherever you feel you can guide me.</p>
+  <div class="grid2">
+    <div class="card"><div class="k">Possible angles to chat about</div>
+      <ul style="margin-left:20px;font-size:16px">
+        <li>How a tool like this might sit within Canada's healthcare settings or primary-care pathways.</li>
+        <li>Where the regulatory or ethics line sits for a non-diagnostic, patient-authored summary in Canada.</li>
+        <li>Any feedback on the study design, or thoughts on connecting with Canadian physicians or women's health contacts.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="box"><b>One request before anything else.</b> Sheetal, please check your workplace rules before your name goes on any of this. Being named on an entry to a prize competition may need a declaration, or may not be allowed. Your view is valuable to me even if your name stays off everything. I would far rather have that than create a problem for you at work.</div>
+
+  <footer>Everything here is my own work and research. No participant is named, and no real patient data has been used; all prototype content is invented and labelled as such.</footer>
+</div>
+</body>
+</html>
